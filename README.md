@@ -2,6 +2,6 @@
 
 Web de Chacinas Prime: empresa y catálogo de productos.
 
-Publicada en https://cristttina19.github.io/chacinas-prime/
+Publicada en https://chacinasprime.com/
 
 Esta copia se genera automáticamente: no la edites aquí.
